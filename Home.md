@@ -1,8 +1,20 @@
 Welcome to the PLN wiki!
 
+## Run example file
+
+Running an example (the famous Tuffy Smokes) from the root folder of the repository:
+
+```./run.sh ./examples/Smokes.metta```
+
+## Import to MeTTa code
+
+First build PLN.metta by executing ./src/build.sh
+
+then import it via the import mechanisms of your MeTTa interpreter.
+
 ## Usage
 
-To interact with PLN in an example file `example.metta`, use the following function:
+To interact with PLN in your MeTTa code, use the following function:
 
 `!(Question $kb $queryTerm $steps))`
 
@@ -18,6 +30,4 @@ To interact with PLN in an example file `example.metta`, use the following funct
 
 **$EvidenceID**: Running ID, so for `Sentence_i` assign evidence ID **i**. Except if one knows 2 inputs are statistically dependent, one can give them the same ID to increase the accuracy of the uncertainty reasoning.
 
-Once this call is formulates in your example file, pass it to run.sh:
-
-`./run.sh example.metta`
+Once this call is formulates your PLN call from your MeTTa code is complete.
