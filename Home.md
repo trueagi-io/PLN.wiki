@@ -8,7 +8,7 @@ Running an example (the famous Tuffy Smokes) from the root folder of the reposit
 
 ## Import to MeTTa code
 
-First build PLN.metta by executing ./src/build.sh
+First build PLN.metta by executing `./src/build.sh`
 
 then import it to your code via the import mechanisms of your MeTTa interpreter.
 
