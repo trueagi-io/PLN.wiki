@@ -10,7 +10,7 @@ Running an example (the famous Tuffy Smokes) from the root folder of the reposit
 
 First build PLN.metta by executing ./src/build.sh
 
-then import it via the import mechanisms of your MeTTa interpreter.
+then import it to your code via the import mechanisms of your MeTTa interpreter.
 
 ## Usage
 
