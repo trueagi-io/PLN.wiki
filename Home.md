@@ -16,6 +16,8 @@ To interact with PLN in an example file `example.metta`, use the following funct
 
 **$steps**: Maximum derivation search depth from premises
 
-Then pass your example to run.sh:
+**$EvidenceID**: Running ID, so for `Sentence_i` assign evidence ID **i**. Except if one knows 2 inputs are statistically dependent, one can give them the same ID to increase the accuracy of the uncertainty reasoning.
+
+Once this call is formulates in your example file, pass it to run.sh:
 
 `./run.sh example.metta`
