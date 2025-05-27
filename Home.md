@@ -4,7 +4,7 @@ Welcome to the PLN wiki!
 
 Running an example (the famous Tuffy Smokes) from the root folder of the repository:
 
-```./run.sh ./examples/Smokes.metta```
+```./run.sh ./examples/Smokes.metta hyperon```
 
 ## Import to MeTTa code
 
