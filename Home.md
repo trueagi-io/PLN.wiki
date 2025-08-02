@@ -39,4 +39,4 @@ To interact with PLN in your MeTTa code, use the following function:
 
 **$EvidenceID**: Running ID, so for `Sentence_i` assign evidence ID **i**. Except if one knows 2 inputs are statistically dependent, one can give them the same ID to increase the accuracy of the uncertainty reasoning.
 
-Once this call is formulates your PLN call from your MeTTa code is complete.
+Once this call is formulated your PLN call from your MeTTa code is complete.
