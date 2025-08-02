@@ -35,7 +35,7 @@ To interact with PLN in your MeTTa code, use the following function:
 
 **$steps**: Maximum derivation search depth from premises
 
-**$quesize**: Size of attention buffer used for inference control
+**$queuesize**: Size of attention buffer used for inference control
 
 **$EvidenceID**: Running ID, so for `Sentence_i` assign evidence ID **i**. Except if one knows 2 inputs are statistically dependent, one can give them the same ID to increase the accuracy of the uncertainty reasoning.
 
