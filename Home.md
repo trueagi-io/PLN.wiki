@@ -1,5 +1,17 @@
 Welcome to the PLN wiki!
 
+## Installation
+
+First install
+1. Hyperon-Experimental https://github.com/trueagi-io/hyperon-experimental
+
+2. MeTTa-Morph directly in your home folder: https://github.com/trueagi-io/metta-morph
+
+Then chekout PLN via 
+```
+git clone https://github.com/trueagi-io/PLN
+```
+
 ## Run example file
 
 Running an example (the famous Tuffy Smokes) from the example folder of the repository:
