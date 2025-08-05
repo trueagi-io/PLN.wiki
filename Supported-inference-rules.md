@@ -1,3 +1,5 @@
+The current implementation features the following PLN inference rules:
+
 - Revision (All)
 
 - Modus Ponens (Implication)
