@@ -15,7 +15,9 @@ Import it to your code via the import mechanisms of your MeTTa interpreter.
 ```
 Then, in order to compile a fast instance with some prior concepts and implications, execute
 
-```!(PLN.Init (kbstatic))```
+```
+!(PLN.Init (kbstatic))
+```
 
 as in the example files.
 
