@@ -23,7 +23,7 @@ as in the example files.
 
 To interact with PLN in your MeTTa code, use the following function:
 
-`!(Question $kb $queryTerm $steps $queuesize))`
+`!(PLN.Query $kb $queryTerm $steps $queuesize))`
 
 **$kb**: A tuple of additional sentences **(Sentence_1 ... Sentence_n)** not known at compile-time.
 
