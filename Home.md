@@ -35,11 +35,17 @@ as in the example files.
 
 ## Usage
 
-To interact with PLN in your MeTTa code, use the following function:
+To interact with PLN in your MeTTa code, use the following functions:
 
-`!(PLN.Query $kb $queryTerm $steps $queuesize))`
+`!(PLN.Derive $Tasks $Beliefs $queryTerm $maxsteps $taskqueuesize $beliefqueuesize))`: Returning all tasks and beliefs after $maxsteps inference steps.
 
-**$kb**: A tuple of additional sentences **(Sentence_1 ... Sentence_n)** not known at compile-time.
+`!(PLN.Query $Tasks $Beliefs $queryTerm $maxsteps $taskqueuesize $beliefqueuesize))`: Returning truth value and evidential base of the $queryTerm sentence only, using PLN.Derive under the hood.
+
+**$Tasks / $Beliefs**: A tuple of additional sentences **(Sentence_1 ... Sentence_n)** not known at compile-time.
+
+**$Tasks**: Active sentences **(Sentence_1 ... Sentence_n)** not known at compile-time.
+
+**$Beliefs**: Additional pieces of knowledge **(Sentence_1 ... Sentence_n)** not known at compile-time.
 
 **Sentence_i**: `(Sentence ($Term (stv $Strength $Confidence) ($EvidenceID))`
 
@@ -47,10 +53,12 @@ To interact with PLN in your MeTTa code, use the following function:
 
 **$queryTerm**: The term the derived sentence should have
 
-**$steps**: Maximum derivation search depth from premises
+**$maxsteps**: Maximum inference steps (in terms of task selections)
 
-**$queuesize**: Size of attention buffer used for inference control
+**$taskqueuesize**: Size of task PQ used for inference control
+
+**$beliefqueuesize**: Size of belief buffer used in inference
 
 **$EvidenceID**: Running ID, so for `Sentence_i` assign evidence ID **i**. Except if one knows 2 inputs are statistically dependent, one can give them the same ID to increase the accuracy of the uncertainty reasoning.
 
-Once this call is formulated your PLN call from your MeTTa code is complete.
+Once this call is formulated your PLN call from your MeTTa code is complete. In most cases $Tasks can be set to $Beliefs (in which case the distinction is made under the hood after multiple task selections), however if one wants only some active pieces of knowledge in the knowledge base to lead to derivations then the distinction becomes useful.
