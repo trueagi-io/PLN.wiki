@@ -23,7 +23,7 @@ Running an example (the famous Tuffy Smokes) from the example folder of the repo
 Import it to your code via the import mechanisms of your MeTTa interpreter.
 
 ```
-!(import! &self PLN)
+!(import! &self (library lib_pln))
 ```
 Then, in order to compile a fast instance with some prior concepts and implications, execute
 
