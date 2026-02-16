@@ -3,12 +3,14 @@ Welcome to the PLN wiki!
 ## Installation
 
 First install
-1. Hyperon-Experimental https://github.com/trueagi-io/hyperon-experimental
 
-2. MeTTa-Morph directly in your home folder: https://github.com/trueagi-io/metta-morph
+1. PeTTa: `git clone https://github.com/trueagi-io/PeTTa`
 
-Then chekout PLN via 
+2. Then chekout PLN into PeTTa as follows:
 ```
+cd PeTTa
+mkdir repos
+cd repos
 git clone https://github.com/trueagi-io/PLN
 ```
 
@@ -16,7 +18,10 @@ git clone https://github.com/trueagi-io/PLN
 
 Running an example (the famous Tuffy Smokes) from the example folder of the repository:
 
-```metta Smokes.metta```
+```
+cd examples
+sh ../../../run.sh Smokes.metta
+```
 
 ## Import to MeTTa code
 
@@ -25,13 +30,6 @@ Import it to your code via the import mechanisms of your MeTTa interpreter.
 ```
 !(import! &self (library lib_pln))
 ```
-Then, in order to compile a fast instance with some prior concepts and implications, execute
-
-```
-!(PLN.Init (kbstatic))
-```
-
-as in the example files.
 
 ## Usage
 
