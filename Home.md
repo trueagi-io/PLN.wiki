@@ -20,7 +20,7 @@ Running an example (the famous Tuffy Smokes) from the example folder of the repo
 
 ```
 cd examples
-sh ../../../run.sh Smokes.metta
+sh ./run.sh ./repos/PLN/examples/Smokes.metta
 ```
 
 ## Import to MeTTa code
