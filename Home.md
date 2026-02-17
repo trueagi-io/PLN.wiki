@@ -34,8 +34,13 @@ sh test.sh
 Import it to your code via the import mechanisms of your MeTTa interpreter.
 
 ```
+!(import! &self (library lib_import))
+!(git-import! "https://github.com/trueagi-io/PLN.git")
 !(import! &self (library PLN lib_pln))
 ```
+
+that way it will install automatically if others run your code.
+
 
 ## Usage
 
