@@ -23,6 +23,13 @@ cd examples
 sh ./run.sh ./repos/PLN/examples/Smokes.metta
 ```
 
+## Run tests:
+
+```
+cd ./repos/PLN
+sh test.sh
+```
+
 ## Import to MeTTa code
 
 Import it to your code via the import mechanisms of your MeTTa interpreter.
