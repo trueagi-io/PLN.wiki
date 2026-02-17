@@ -34,7 +34,7 @@ sh test.sh
 Import it to your code via the import mechanisms of your MeTTa interpreter.
 
 ```
-!(import! &self (library lib_pln))
+!(import! &self (library PLN lib_pln))
 ```
 
 ## Usage
