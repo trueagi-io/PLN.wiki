@@ -16,10 +16,9 @@ git clone https://github.com/trueagi-io/PLN
 
 ## Run example file
 
-Running an example (the famous Tuffy Smokes) from the example folder of the repository:
+Running an example (the famous Tuffy Smokes) from the PeTTa root folder:
 
 ```
-cd examples
 sh ./run.sh ./repos/PLN/examples/Smokes.metta
 ```
 
